@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T07:25+00:00",
+ "stand": "2026-12-04T05:59+00:00",
  "tage": [
   {
    "datum": "2026-11-30",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 3.9,
      "gesundheit": 9,
      "kcal_portion": 380,
-     "begruendung": "Hirse, Tomaten, Nüsse – nährstoffreich und leicht"
+     "begruendung": "Hirse, Tomaten, Haselnüsse, nährstoffreich, wenig Fett."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -27,7 +27,7 @@
      "eiweiss_100g": 4.1,
      "gesundheit": 3,
      "kcal_portion": 850,
-     "begruendung": "Fette Wurst, cremige Sauce, wenig Gemüse"
+     "begruendung": "Fette Wurst, cremige Sauce, Kartoffelpüree."
     }
    ]
   },
@@ -45,7 +45,7 @@
      "eiweiss_100g": 3.8,
      "gesundheit": 7,
      "kcal_portion": 620,
-     "begruendung": "Proteinreich, ballaststoffreich, moderate Kalorien"
+     "begruendung": "Proteinreich, ballaststoffreich, Reis moderat."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 2.9,
      "gesundheit": 5,
      "kcal_portion": 680,
-     "begruendung": "Pasta mit Öl, wenig Ballaststoffe"
+     "begruendung": "Pasta mit Öl, wenig Gemüse, moderat."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 10.4,
      "gesundheit": 5,
      "kcal_portion": 720,
-     "begruendung": "Fettreiches Gulasch, Spätzle erhöhen Kohlenhydrate"
+     "begruendung": "Fleischgulasch, Paprika, Spätzle, ausgewogen aber fettig."
     }
    ]
   },
@@ -87,7 +87,7 @@
      "eiweiss_100g": 4.8,
      "gesundheit": 8,
      "kcal_portion": 500,
-     "begruendung": "Vegan, proteinreich, ausgewogene Beilagen"
+     "begruendung": "Vegan, proteinreich, viel Gemüse, moderate Kalorien."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -99,7 +99,7 @@
      "eiweiss_100g": 2.1,
      "gesundheit": 8,
      "kcal_portion": 350,
-     "begruendung": "Viel Gemüse, wenig Fett, sättigend"
+     "begruendung": "Viel Gemüse, wenig Fett, ballaststoffreich."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 157.0,
      "eiweiss_100g": 9.0,
-     "gesundheit": 4,
-     "kcal_portion": 750,
-     "begruendung": "Panierte Schnitzel, cremige Sauce, kalorienreich"
+     "gesundheit": 5,
+     "kcal_portion": 770,
+     "begruendung": "Panierte Schnitzel, Pilzsauce, Spätzle, kalorienreich."
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 5.9,
      "gesundheit": 8,
      "kcal_portion": 540,
-     "begruendung": "Vegan, proteinreich, wenig Fett"
+     "begruendung": "Vegan, proteinreich, wenig Fett."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -141,7 +141,7 @@
      "eiweiss_100g": 1.2,
      "gesundheit": 6,
      "kcal_portion": 540,
-     "begruendung": "Rösti fettig, aber gesunder Kürbisragout"
+     "begruendung": "Rösti fettig, aber Kürbisragout liefert Nährstoffe."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -153,7 +153,7 @@
      "eiweiss_100g": 6.6,
      "gesundheit": 6,
      "kcal_portion": 580,
-     "begruendung": "Linsen gut, Spätzle erhöhen Kohlenhydrate"
+     "begruendung": "Linsen gut, Spätzle erhöhen Kohlenhydrate."
     }
    ]
   },
@@ -171,7 +171,7 @@
      "eiweiss_100g": 4.8,
      "gesundheit": 7,
      "kcal_portion": 460,
-     "begruendung": "Tofu, Vollkorn, wenig Fett"
+     "begruendung": "Pilaw mit Tofu, proteinreich, moderate Kalorien."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -183,7 +183,7 @@
      "eiweiss_100g": 4.8,
      "gesundheit": 2,
      "kcal_portion": 950,
-     "begruendung": "Frittierte Pommes, viel Käse, sehr kalorienreich"
+     "begruendung": "Frittierte Pommes, viel Käse, sehr kalorienreich."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -195,7 +195,7 @@
      "eiweiss_100g": 7.0,
      "gesundheit": 4,
      "kcal_portion": 720,
-     "begruendung": "Frittierter Fisch, viel Fett, wenig Gemüse"
+     "begruendung": "Frittierter Fisch, Sahnesauce, viele Kohlenhydrate."
     }
    ]
   }
