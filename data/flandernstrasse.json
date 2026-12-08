@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07T06:11+00:00",
+ "stand": "2026-12-08T05:59+00:00",
  "tage": [
   {
    "datum": "2026-12-07",
@@ -14,8 +14,8 @@
      "kcal_100g": 108.0,
      "eiweiss_100g": 4.4,
      "gesundheit": 8,
-     "kcal_portion": 540,
-     "begruendung": "Viel Gemüse, proteinreich, moderate Kohlenhydrate."
+     "kcal_portion": 580,
+     "begruendung": "Viel Gemüse, pflanzliches Protein, moderater Reis"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 222.0,
      "eiweiss_100g": 8.5,
-     "gesundheit": 4,
+     "gesundheit": 3,
      "kcal_portion": 850,
-     "begruendung": "Fettreiche Käseknacker und Pommes sehr kalorienreich."
+     "begruendung": "Frittierte Knacker, Pommes, viel Fett"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 80.0,
      "eiweiss_100g": 2.4,
-     "gesundheit": 9,
-     "kcal_portion": 530,
-     "begruendung": "Vollkorn, viel Gemüse, wenig Fett."
+     "gesundheit": 8,
+     "kcal_portion": 540,
+     "begruendung": "Vollkorn, viel Gemüse, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -56,8 +56,8 @@
      "kcal_100g": 28.0,
      "eiweiss_100g": 0.4,
      "gesundheit": 5,
-     "kcal_portion": 750,
-     "begruendung": "Ravioli mit Sahnesauce, wenig Gemüse."
+     "kcal_portion": 680,
+     "begruendung": "Ravioli mit Sahnesauce, moderate Menge"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -67,9 +67,9 @@
      "vegetarisch": false,
      "kcal_100g": 127.0,
      "eiweiss_100g": 5.4,
-     "gesundheit": 5,
-     "kcal_portion": 820,
-     "begruendung": "Panierter Fisch, Remoulade und Bratkartoffeln kalorienreich."
+     "gesundheit": 4,
+     "kcal_portion": 770,
+     "begruendung": "Panierter Fisch, Remoulade, Bratkartoffeln – fettig"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
      "gesundheit": 6,
-     "kcal_portion": 620,
-     "begruendung": "Kartoffeln mit Gemüse, aber fettreicher Dip."
+     "kcal_portion": 630,
+     "begruendung": "Kartoffeln mit Öl, aber grüne Bohnen als Ausgleich"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -98,8 +98,8 @@
      "kcal_100g": 80.0,
      "eiweiss_100g": 1.4,
      "gesundheit": 7,
-     "kcal_portion": 650,
-     "begruendung": "Gemüse und Mango, aber frittierte Kartoffeln."
+     "kcal_portion": 610,
+     "begruendung": "Gemüse und Frikadelle, aber süße Mango‑Curry‑Salsa"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 152.0,
      "eiweiss_100g": 8.0,
-     "gesundheit": 7,
-     "kcal_portion": 680,
-     "begruendung": "Hähnchen proteinreich, Tomatenspaghetti leicht."
+     "gesundheit": 5,
+     "kcal_portion": 750,
+     "begruendung": "Fleisch, Tomatensauce, aber schwere Spaghetti"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 720,
-     "begruendung": "Pesto enthält gesunde Fette, aber viel Kalorien."
+     "begruendung": "Vollkornnudeln, gesunde Fette, aber viel Öl"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -139,9 +139,9 @@
      "vegetarisch": false,
      "kcal_100g": 115.0,
      "eiweiss_100g": 8.7,
-     "gesundheit": 5,
-     "kcal_portion": 770,
-     "begruendung": "Sahnesauce und Spätzle erhöhen Kalorien."
+     "gesundheit": 4,
+     "kcal_portion": 800,
+     "begruendung": "Sahnesauce und Spätzle sehr kalorienreich"
     }
    ]
   },
@@ -157,9 +157,9 @@
      "vegetarisch": true,
      "kcal_100g": 121.0,
      "eiweiss_100g": 5.7,
-     "gesundheit": 8,
+     "gesundheit": 7,
      "kcal_portion": 560,
-     "begruendung": "Pflanzliches Protein, viel Gewürz, moderate Kalorien."
+     "begruendung": "Pflanzliches Protein, Gewürze, leichter Reis"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -170,8 +170,8 @@
      "kcal_100g": 421.0,
      "eiweiss_100g": 23.5,
      "gesundheit": 5,
-     "kcal_portion": 800,
-     "begruendung": "Fisch gut, aber Chips und Sahnesauce schwer."
+     "kcal_portion": 650,
+     "begruendung": "Fisch gut, aber frittierte Chips und Sahnesauce"
     }
    ]
   }
