@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-09T06:41+00:00",
+ "stand": "2026-12-10T06:46+00:00",
  "tage": [
   {
    "datum": "2026-12-07",
@@ -14,8 +14,8 @@
      "kcal_100g": 108.0,
      "eiweiss_100g": 4.4,
      "gesundheit": 8,
-     "kcal_portion": 560,
-     "begruendung": "Proteinreich, ballaststoffreich, wenig Fett"
+     "kcal_portion": 580,
+     "begruendung": "Viel Gemüse, pflanzliches Protein, moderater Reis"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -25,9 +25,9 @@
      "vegetarisch": false,
      "kcal_100g": 222.0,
      "eiweiss_100g": 8.5,
-     "gesundheit": 3,
-     "kcal_portion": 850,
-     "begruendung": "Frittierte Knacker, Pommes, viel Fett"
+     "gesundheit": 4,
+     "kcal_portion": 800,
+     "begruendung": "Fettreiche Käseknacker, Pommes, wenig Gemüse"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 80.0,
      "eiweiss_100g": 2.4,
-     "gesundheit": 8,
-     "kcal_portion": 560,
-     "begruendung": "Vollkorn, Gemüse, wenig Fett"
+     "gesundheit": 9,
+     "kcal_portion": 540,
+     "begruendung": "Vollkorn, viel Gemüse, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -55,9 +55,9 @@
      "vegetarisch": true,
      "kcal_100g": 28.0,
      "eiweiss_100g": 0.4,
-     "gesundheit": 4,
-     "kcal_portion": 780,
-     "begruendung": "Ravioli mit Sahnesauce, hoher Fettgehalt"
+     "gesundheit": 6,
+     "kcal_portion": 690,
+     "begruendung": "Pilze gut, aber schwere Rahmsauce"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 5.4,
      "gesundheit": 5,
      "kcal_portion": 770,
-     "begruendung": "Panierter Fisch, Remoulade, Bratkartoffeln – mäßig"
+     "begruendung": "Panierte Fischfilet, Remoulade, Bratkartoffeln, fettig"
     }
    ]
   },
@@ -86,8 +86,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
      "gesundheit": 6,
-     "kcal_portion": 640,
-     "begruendung": "Kartoffeln mit Gemüse, aber fettreiche Dip"
+     "kcal_portion": 560,
+     "begruendung": "Kartoffeln mit Gemüse, aber fettreicher Dip"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -99,7 +99,7 @@
      "eiweiss_100g": 1.4,
      "gesundheit": 7,
      "kcal_portion": 610,
-     "begruendung": "Gemüse, mageres Protein, aber süße Sauce"
+     "begruendung": "Gemüse und Frikadelle, Mango liefert Vitamine"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 152.0,
      "eiweiss_100g": 8.0,
-     "gesundheit": 5,
-     "kcal_portion": 750,
-     "begruendung": "Panierte Hähnchen, Tomatensauce, hohe Kalorien"
+     "gesundheit": 7,
+     "kcal_portion": 680,
+     "begruendung": "Mageres Hähnchen, Tomatensauce, aber Spaghetti"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 720,
-     "begruendung": "Vollkornnudeln, gesunde Fette, aber viel Öl"
+     "begruendung": "Vollkornnudeln, gesunde Fette, wenig Gemüse"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -139,9 +139,9 @@
      "vegetarisch": false,
      "kcal_100g": 115.0,
      "eiweiss_100g": 8.7,
-     "gesundheit": 4,
-     "kcal_portion": 800,
-     "begruendung": "Sahnesauce und Spätzle sehr kalorienreich"
+     "gesundheit": 5,
+     "kcal_portion": 720,
+     "begruendung": "Sahnesauce und Spätzle erhöhen Kalorien"
     }
    ]
   },
@@ -157,9 +157,9 @@
      "vegetarisch": true,
      "kcal_100g": 121.0,
      "eiweiss_100g": 5.7,
-     "gesundheit": 7,
-     "kcal_portion": 590,
-     "begruendung": "Pflanzliches Protein, wenig Fett, Reis"
+     "gesundheit": 8,
+     "kcal_portion": 560,
+     "begruendung": "Pflanzliches Protein, Gewürze, moderater Reis"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -170,8 +170,8 @@
      "kcal_100g": 421.0,
      "eiweiss_100g": 23.5,
      "gesundheit": 5,
-     "kcal_portion": 680,
-     "begruendung": "Fisch gut, aber Pommes und Sahnesauce schwer"
+     "kcal_portion": 650,
+     "begruendung": "Fisch gut, aber frittierte Chips und Sahnesauce"
     }
    ]
   }
