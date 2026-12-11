@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T06:46+00:00",
+ "stand": "2026-12-11T06:37+00:00",
  "tage": [
   {
    "datum": "2026-12-07",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 4.4,
      "gesundheit": 8,
      "kcal_portion": 580,
-     "begruendung": "Viel Gemüse, pflanzliches Protein, moderater Reis"
+     "begruendung": "Viel Gemüse, pflanzliches Protein, moderater Reis."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -26,8 +26,8 @@
      "kcal_100g": 174.0,
      "eiweiss_100g": 5.9,
      "gesundheit": 3,
-     "kcal_portion": 850,
-     "begruendung": "Viele Fette, Käse, Bratensauce, hohe Kalorien"
+     "kcal_portion": 980,
+     "begruendung": "Frittierte Pommes, Bratensauce, viel Käse."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -38,8 +38,8 @@
      "kcal_100g": 222.0,
      "eiweiss_100g": 8.5,
      "gesundheit": 4,
-     "kcal_portion": 800,
-     "begruendung": "Fettreiche Käseknacker, Pommes, wenig Gemüse"
+     "kcal_portion": 950,
+     "begruendung": "Frittierte Knacker, Pommes, hoher Fettgehalt."
     }
    ]
   },
@@ -56,8 +56,8 @@
      "kcal_100g": 80.0,
      "eiweiss_100g": 2.4,
      "gesundheit": 9,
-     "kcal_portion": 540,
-     "begruendung": "Vollkorn, viel Gemüse, wenig Fett"
+     "kcal_portion": 560,
+     "begruendung": "Vollkorn, viel Gemüse, wenig Fett."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -68,8 +68,8 @@
      "kcal_100g": 28.0,
      "eiweiss_100g": 0.4,
      "gesundheit": 6,
-     "kcal_portion": 690,
-     "begruendung": "Pilze gut, aber schwere Rahmsauce"
+     "kcal_portion": 770,
+     "begruendung": "Ravioli mit Sahnesauce, Pilze, moderat."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -80,8 +80,8 @@
      "kcal_100g": 127.0,
      "eiweiss_100g": 5.4,
      "gesundheit": 5,
-     "kcal_portion": 770,
-     "begruendung": "Panierte Fischfilet, Remoulade, Bratkartoffeln, fettig"
+     "kcal_portion": 840,
+     "begruendung": "Panierter Fisch, Remoulade, Bratkartoffeln, fettig."
     }
    ]
   },
@@ -98,8 +98,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
      "gesundheit": 6,
-     "kcal_portion": 560,
-     "begruendung": "Kartoffeln mit Gemüse, aber fettreicher Dip"
+     "kcal_portion": 730,
+     "begruendung": "Kartoffeln mit Öl, grünes Gemüse, wenig Fett."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -110,8 +110,8 @@
      "kcal_100g": 80.0,
      "eiweiss_100g": 1.4,
      "gesundheit": 7,
-     "kcal_portion": 610,
-     "begruendung": "Gemüse und Frikadelle, Mango liefert Vitamine"
+     "kcal_portion": 690,
+     "begruendung": "Gemüse, mageres Protein, süße Mango, moderate Kartoffeln."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -122,8 +122,8 @@
      "kcal_100g": 152.0,
      "eiweiss_100g": 8.0,
      "gesundheit": 7,
-     "kcal_portion": 680,
-     "begruendung": "Mageres Hähnchen, Tomatensauce, aber Spaghetti"
+     "kcal_portion": 770,
+     "begruendung": "Mageres Hähnchen, Tomatensauce, aber Spaghetti."
     }
    ]
   },
@@ -141,7 +141,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 6,
      "kcal_portion": 720,
-     "begruendung": "Vollkornnudeln, gesunde Fette, wenig Gemüse"
+     "begruendung": "Vollkornnudeln, gesunde Fette, wenig Gemüse."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -152,8 +152,8 @@
      "kcal_100g": 115.0,
      "eiweiss_100g": 8.7,
      "gesundheit": 5,
-     "kcal_portion": 720,
-     "begruendung": "Sahnesauce und Spätzle erhöhen Kalorien"
+     "kcal_portion": 820,
+     "begruendung": "Sahnesauce und Spätzle erhöhen Kalorien."
     }
    ]
   },
@@ -170,8 +170,8 @@
      "kcal_100g": 121.0,
      "eiweiss_100g": 5.7,
      "gesundheit": 8,
-     "kcal_portion": 560,
-     "begruendung": "Pflanzliches Protein, Gewürze, moderater Reis"
+     "kcal_portion": 620,
+     "begruendung": "Pflanzliches Protein, wenig Fett, Duftreis."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -182,8 +182,8 @@
      "kcal_100g": 150.0,
      "eiweiss_100g": 4.7,
      "gesundheit": 5,
-     "kcal_portion": 750,
-     "begruendung": "Vegetarisch, aber frittierte Pommes und Soße"
+     "kcal_portion": 860,
+     "begruendung": "Pommes mit Sojabolognese, proteinreich, aber fettig."
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -194,8 +194,8 @@
      "kcal_100g": 421.0,
      "eiweiss_100g": 23.5,
      "gesundheit": 5,
-     "kcal_portion": 650,
-     "begruendung": "Fisch gut, aber frittierte Chips und Sahnesauce"
+     "kcal_portion": 850,
+     "begruendung": "Fisch gut, aber frittierte Chips und Sahnesauce."
     }
    ]
   }
