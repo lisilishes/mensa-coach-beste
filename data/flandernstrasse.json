@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T06:36+00:00",
+ "stand": "2026-12-16T05:39+00:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -13,9 +13,9 @@
      "vegetarisch": true,
      "kcal_100g": 95.0,
      "eiweiss_100g": 2.9,
-     "gesundheit": 6,
-     "kcal_portion": 580,
-     "begruendung": "Gemüse gut, aber Pfannengerichte fettig"
+     "gesundheit": 7,
+     "kcal_portion": 560,
+     "begruendung": "Gemüse, wenig Fett, sättigend"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -25,9 +25,9 @@
      "vegetarisch": true,
      "kcal_100g": 186.0,
      "eiweiss_100g": 8.0,
-     "gesundheit": 5,
+     "gesundheit": 4,
      "kcal_portion": 720,
-     "begruendung": "Käse viel, aber Portion moderat"
+     "begruendung": "Käsig, kalorienreich, wenig Gemüse"
     }
    ]
   },
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 131.0,
      "eiweiss_100g": 7.6,
-     "gesundheit": 8,
-     "kcal_portion": 560,
-     "begruendung": "Proteinreich, wenig Fett"
+     "gesundheit": 7,
+     "kcal_portion": 580,
+     "begruendung": "Proteinreich, ballaststoffreich, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 3,
-     "kcal_portion": 850,
-     "begruendung": "Fettreich, klassische Bratenspeise"
+     "gesundheit": 4,
+     "kcal_portion": 800,
+     "begruendung": "Fettreiches Fleisch, Bratensauce, Kohlenhydrate"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -68,7 +68,7 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 1.9,
      "gesundheit": 8,
-     "kcal_portion": 480,
+     "kcal_portion": 450,
      "begruendung": "Vegan, ballaststoffreich, wenig Fett"
     }
    ]
@@ -87,7 +87,7 @@
      "eiweiss_100g": 4.6,
      "gesundheit": 7,
      "kcal_portion": 540,
-     "begruendung": "Tomatensauce, wenig Fett"
+     "begruendung": "Vollkornpasta, Tomatensauce, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -99,7 +99,7 @@
      "eiweiss_100g": 2.7,
      "gesundheit": 6,
      "kcal_portion": 620,
-     "begruendung": "Frittierte Rollen, aber Gemüse"
+     "begruendung": "Frittierte Rollen, aber Gemüse und Reis"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -110,8 +110,8 @@
      "kcal_100g": 127.0,
      "eiweiss_100g": 10.4,
      "gesundheit": 5,
-     "kcal_portion": 770,
-     "begruendung": "Spätzle und Gulasch, kalorienreich"
+     "kcal_portion": 750,
+     "begruendung": "Fleisch, Spätzle, moderate Gemüseanteile"
     }
    ]
   },
@@ -128,8 +128,8 @@
      "kcal_100g": 101.0,
      "eiweiss_100g": 3.6,
      "gesundheit": 9,
-     "kcal_portion": 540,
-     "begruendung": "Vollkorn, Hülsenfrüchte, ballaststoffreich"
+     "kcal_portion": 560,
+     "begruendung": "Vollkorn, Hülsenfrüchte, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -139,9 +139,9 @@
      "vegetarisch": true,
      "kcal_100g": 238.0,
      "eiweiss_100g": 6.9,
-     "gesundheit": 7,
-     "kcal_portion": 610,
-     "begruendung": "Tofu gut, Sauce mäßig"
+     "gesundheit": 8,
+     "kcal_portion": 540,
+     "begruendung": "Vollwertig, Tofu, viel Gemüse"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -152,8 +152,8 @@
      "kcal_100g": 108.0,
      "eiweiss_100g": 4.2,
      "gesundheit": 5,
-     "kcal_portion": 750,
-     "begruendung": "Fleisch, Sahnesauce, kalorienreich"
+     "kcal_portion": 730,
+     "begruendung": "Fleisch, Sahnesauce, hohe Kalorien"
     }
    ]
   },
@@ -169,9 +169,9 @@
      "vegetarisch": true,
      "kcal_100g": 161.0,
      "eiweiss_100g": 8.2,
-     "gesundheit": 7,
-     "kcal_portion": 560,
-     "begruendung": "Sojabolognese proteinreich, wenig Fett"
+     "gesundheit": 8,
+     "kcal_portion": 530,
+     "begruendung": "Sojabolognese, proteinreich, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -182,8 +182,8 @@
      "kcal_100g": 187.0,
      "eiweiss_100g": 6.7,
      "gesundheit": 5,
-     "kcal_portion": 700,
-     "begruendung": "Panierte Fisch, Remoulade, kalorienreich"
+     "kcal_portion": 680,
+     "begruendung": "Panierter Fisch, Remoulade, Kartoffelsalat"
     }
    ]
   }
