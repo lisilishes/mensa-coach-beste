@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T05:39+00:00",
+ "stand": "2026-12-17T05:41+00:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -14,8 +14,8 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 2.9,
      "gesundheit": 7,
-     "kcal_portion": 560,
-     "begruendung": "Gemüse, wenig Fett, sättigend"
+     "kcal_portion": 540,
+     "begruendung": "Gemüse, wenig Fett, kohlenhydratreich"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 4,
+     "gesundheit": 5,
      "kcal_portion": 800,
-     "begruendung": "Fettreiches Fleisch, Bratensauce, Kohlenhydrate"
+     "begruendung": "Fettreich, aber Gemüsebeilage"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -68,8 +68,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 1.9,
      "gesundheit": 8,
-     "kcal_portion": 450,
-     "begruendung": "Vegan, ballaststoffreich, wenig Fett"
+     "kcal_portion": 420,
+     "begruendung": "Vollwertig, vegane Sauce, Salat"
     }
    ]
   },
@@ -85,9 +85,9 @@
      "vegetarisch": true,
      "kcal_100g": 158.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 7,
-     "kcal_portion": 540,
-     "begruendung": "Vollkornpasta, Tomatensauce, wenig Fett"
+     "gesundheit": 8,
+     "kcal_portion": 460,
+     "begruendung": "Tomatensugo, ballaststoffreich, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -98,8 +98,8 @@
      "kcal_100g": 150.0,
      "eiweiss_100g": 2.7,
      "gesundheit": 6,
-     "kcal_portion": 620,
-     "begruendung": "Frittierte Rollen, aber Gemüse und Reis"
+     "kcal_portion": 480,
+     "begruendung": "Leicht, aber frittierte Rollen"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 127.0,
      "eiweiss_100g": 10.4,
-     "gesundheit": 5,
+     "gesundheit": 6,
      "kcal_portion": 750,
-     "begruendung": "Fleisch, Spätzle, moderate Gemüseanteile"
+     "begruendung": "Fleisch, Spätzle, moderat ausgewogen"
     }
    ]
   },
@@ -129,7 +129,7 @@
      "eiweiss_100g": 3.6,
      "gesundheit": 9,
      "kcal_portion": 560,
-     "begruendung": "Vollkorn, Hülsenfrüchte, wenig Fett"
+     "begruendung": "Vollkorn, Hülsenfrüchte, nährstoffreich"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -141,7 +141,7 @@
      "eiweiss_100g": 6.9,
      "gesundheit": 8,
      "kcal_portion": 540,
-     "begruendung": "Vollwertig, Tofu, viel Gemüse"
+     "begruendung": "Vollwertig, pflanzlich, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -153,7 +153,7 @@
      "eiweiss_100g": 4.2,
      "gesundheit": 5,
      "kcal_portion": 730,
-     "begruendung": "Fleisch, Sahnesauce, hohe Kalorien"
+     "begruendung": "Fettig, aber Protein, Beilagen kalorienreich"
     }
    ]
   },
@@ -169,9 +169,9 @@
      "vegetarisch": true,
      "kcal_100g": 161.0,
      "eiweiss_100g": 8.2,
-     "gesundheit": 8,
-     "kcal_portion": 530,
-     "begruendung": "Sojabolognese, proteinreich, wenig Fett"
+     "gesundheit": 7,
+     "kcal_portion": 500,
+     "begruendung": "Pflanzliche Bolognese, ballaststoffreich"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -182,7 +182,7 @@
      "kcal_100g": 187.0,
      "eiweiss_100g": 6.7,
      "gesundheit": 5,
-     "kcal_portion": 680,
+     "kcal_portion": 660,
      "begruendung": "Panierter Fisch, Remoulade, Kartoffelsalat"
     }
    ]
