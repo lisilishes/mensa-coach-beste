@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T05:41+00:00",
+ "stand": "2026-12-18T05:40+00:00",
  "tage": [
   {
    "datum": "2026-12-14",
@@ -15,7 +15,7 @@
      "eiweiss_100g": 2.8,
      "gesundheit": 7,
      "kcal_portion": 590,
-     "begruendung": "Eiweiß, aber Sahnedip erhöht Fett"
+     "begruendung": "Protein, aber Sahnedip, moderat"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -55,9 +55,9 @@
      "vegetarisch": false,
      "kcal_100g": 125.0,
      "eiweiss_100g": 7.2,
-     "gesundheit": 5,
-     "kcal_portion": 800,
-     "begruendung": "Fettreich, aber Gemüsebeilage"
+     "gesundheit": 3,
+     "kcal_portion": 850,
+     "begruendung": "Fettreich, schwere Sauce, hoher Kaloriengehalt"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -69,7 +69,7 @@
      "eiweiss_100g": 1.9,
      "gesundheit": 8,
      "kcal_portion": 420,
-     "begruendung": "Vollwertig, vegane Sauce, Salat"
+     "begruendung": "Vollwertig, veganes Dip, ballaststoffreich"
     }
    ]
   },
@@ -85,9 +85,9 @@
      "vegetarisch": true,
      "kcal_100g": 158.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 8,
-     "kcal_portion": 460,
-     "begruendung": "Tomatensugo, ballaststoffreich, wenig Fett"
+     "gesundheit": 7,
+     "kcal_portion": 500,
+     "begruendung": "Tomatensauce, wenig Fett, einfache Kohlenhydrate"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -97,9 +97,9 @@
      "vegetarisch": true,
      "kcal_100g": 96.0,
      "eiweiss_100g": 2.3,
-     "gesundheit": 3,
-     "kcal_portion": 420,
-     "begruendung": "Zuckerreich, wenig Protein"
+     "gesundheit": 6,
+     "kcal_portion": 380,
+     "begruendung": "Süß, wenig Protein, moderate Kalorien"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -109,9 +109,9 @@
      "vegetarisch": false,
      "kcal_100g": 119.0,
      "eiweiss_100g": 4.6,
-     "gesundheit": 5,
+     "gesundheit": 4,
      "kcal_portion": 770,
-     "begruendung": "Wurst, frittierte Kartoffeln, kalorienreich"
+     "begruendung": "Fleisch, frittierte Kartoffeln, kalorienreich"
     }
    ]
   },
@@ -152,8 +152,8 @@
      "kcal_100g": 158.0,
      "eiweiss_100g": 9.5,
      "gesundheit": 4,
-     "kcal_portion": 720,
-     "begruendung": "Frittierte Wings, cremiger Dip, hohe Kalorien"
+     "kcal_portion": 750,
+     "begruendung": "Frittierte Wings, Sahnesauce, sehr kalorienreich"
     }
    ]
   },
@@ -170,7 +170,7 @@
      "kcal_100g": 161.0,
      "eiweiss_100g": 8.2,
      "gesundheit": 7,
-     "kcal_portion": 500,
+     "kcal_portion": 520,
      "begruendung": "Pflanzliche Bolognese, ballaststoffreich"
     },
     {
@@ -183,7 +183,7 @@
      "eiweiss_100g": 6.2,
      "gesundheit": 5,
      "kcal_portion": 650,
-     "begruendung": "Fisch, aber panierte Sauce und Pommes"
+     "begruendung": "Fisch, aber panierte Sauce, mittig"
     }
    ]
   }
