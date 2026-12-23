@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T05:46+00:00",
+ "stand": "2026-12-23T05:47+00:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -14,8 +14,8 @@
      "kcal_100g": 129.0,
      "eiweiss_100g": 3.2,
      "gesundheit": 6,
-     "kcal_portion": 620,
-     "begruendung": "Kohlenhydratreich, aber mit frischer Tomate und Rucola"
+     "kcal_portion": 560,
+     "begruendung": "Kohlenhydratreich, Tomatensauce liefert Antioxidantien"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -26,8 +26,8 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 4.7,
      "gesundheit": 4,
-     "kcal_portion": 820,
-     "begruendung": "Fettig, wenig Gemüse, hoher Kaloriengehalt"
+     "kcal_portion": 850,
+     "begruendung": "Fettig, viel Fleisch, wenig Gemüse"
     }
    ]
   },
@@ -44,8 +44,8 @@
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
      "gesundheit": 7,
-     "kcal_portion": 560,
-     "begruendung": "Gemüse‑reich, moderate Kohlenhydrate, ausgewogen"
+     "kcal_portion": 620,
+     "begruendung": "Gemüse‑reich, moderate Kohlenhydrate, wenig Fett"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -57,7 +57,7 @@
      "eiweiss_100g": 5.6,
      "gesundheit": 3,
      "kcal_portion": 950,
-     "begruendung": "Sehr fettreich, wenig Ballaststoffe, kalorienintensiv"
+     "begruendung": "Sehr kalorienreich, viel Fett, wenig Ballaststoffe"
     }
    ]
   },
