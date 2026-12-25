@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T05:48+00:00",
+ "stand": "2026-12-25T05:50+00:00",
  "tage": [
   {
    "datum": "2026-12-21",
@@ -14,8 +14,8 @@
      "kcal_100g": 129.0,
      "eiweiss_100g": 3.2,
      "gesundheit": 5,
-     "kcal_portion": 600,
-     "begruendung": "Kohlenhydratreich, wenig Protein, frische Rucola"
+     "kcal_portion": 680,
+     "begruendung": "Kohlenhydratreich, wenig Protein, leichte Sauce"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -26,7 +26,7 @@
      "kcal_100g": 95.0,
      "eiweiss_100g": 4.7,
      "gesundheit": 4,
-     "kcal_portion": 800,
+     "kcal_portion": 820,
      "begruendung": "Fettig, viel Fleisch, wenig Gemüse"
     }
    ]
@@ -43,9 +43,9 @@
      "vegetarisch": true,
      "kcal_100g": 88.0,
      "eiweiss_100g": 2.0,
-     "gesundheit": 6,
-     "kcal_portion": 650,
-     "begruendung": "Gemüse, aber Kartoffeln und Reis erhöhen Kalorien"
+     "gesundheit": 7,
+     "kcal_portion": 560,
+     "begruendung": "Gemüse‑reich, moderate Kohlenhydrate"
     },
     {
      "kategorie": "HAUPTGERICHT",
@@ -56,8 +56,8 @@
      "kcal_100g": 131.0,
      "eiweiss_100g": 5.6,
      "gesundheit": 3,
-     "kcal_portion": 750,
-     "begruendung": "Fettig, schwere Soße, wenig Ballaststoffe"
+     "kcal_portion": 950,
+     "begruendung": "Sehr kalorienreich, viel Fett und Fleisch"
     }
    ]
   },
